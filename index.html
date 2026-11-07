@@ -1257,6 +1257,272 @@
             border-color: var(--accent-pink);
             color: white;
         }
+
+        /* ===== MOBIL & RESPONSIVE TASARIM ===== */
+        @media (max-width: 992px) {
+            .navbar {
+                padding: 16px 24px;
+            }
+
+            .hamburger {
+                display: flex;
+                z-index: 1001;
+            }
+
+            .hamburger.active span:nth-child(1) {
+                transform: translateY(7.5px) rotate(45deg);
+            }
+
+            .hamburger.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .hamburger.active span:nth-child(3) {
+                transform: translateY(-7.5px) rotate(-45deg);
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 75%;
+                max-width: 320px;
+                height: 100vh;
+                background: rgba(13, 9, 30, 0.98);
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+                border-left: 1px solid rgba(255, 255, 255, 0.1);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 24px;
+                transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+                z-index: 1000;
+                padding: 40px 20px;
+                box-shadow: -10px 0 40px rgba(0, 0, 0, 0.6);
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .nav-links a {
+                font-size: 1.1rem;
+            }
+
+            .hero {
+                padding: 120px 24px 60px;
+                min-height: auto;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+                text-align: center;
+            }
+
+            .hero-content {
+                align-items: center;
+            }
+
+            .hero-desc {
+                max-width: 100%;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+                width: 100%;
+            }
+
+            .hero-stats {
+                justify-content: center;
+                gap: 24px;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 32px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .navbar {
+                padding: 14px 18px;
+            }
+
+            .hero {
+                padding: 100px 18px 50px;
+            }
+
+            .hero h1 {
+                font-size: 2.3rem;
+                letter-spacing: -0.5px;
+            }
+
+            .hero-desc {
+                font-size: 0.95rem;
+                line-height: 1.6;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+                gap: 12px;
+            }
+
+            .btn-primary, .btn-android, .btn-secondary {
+                width: 100%;
+                justify-content: center;
+                padding: 14px 20px;
+                font-size: 0.95rem;
+            }
+
+            .hero-stats {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 12px;
+                width: 100%;
+                margin-top: 8px;
+            }
+
+            .stat-value {
+                font-size: 1.3rem;
+            }
+
+            .stat-label {
+                font-size: 0.68rem;
+            }
+
+            .app-mockup {
+                max-width: 100%;
+            }
+
+            .mockup-body {
+                grid-template-columns: 50px 1fr;
+                min-height: 250px;
+            }
+
+            .mockup-sidebar {
+                padding: 12px 6px;
+                gap: 8px;
+            }
+
+            .mockup-sidebar-icon {
+                width: 32px;
+                height: 32px;
+            }
+
+            .mockup-content {
+                padding: 14px;
+            }
+
+            .float-card {
+                display: none;
+            }
+
+            .features {
+                padding: 70px 18px;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .section-header p {
+                font-size: 0.9rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .how-it-works {
+                padding: 70px 18px;
+            }
+
+            .steps-container::before {
+                left: 24px;
+            }
+
+            .step-item {
+                gap: 18px;
+                padding: 20px 0;
+            }
+
+            .step-number {
+                width: 48px;
+                height: 48px;
+                min-width: 48px;
+                font-size: 1.1rem;
+                border-radius: 14px;
+            }
+
+            .platforms {
+                padding: 70px 18px;
+            }
+
+            .platforms-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .specs {
+                padding: 70px 18px;
+            }
+
+            .specs-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .download-section {
+                padding: 70px 18px;
+            }
+
+            .download-box {
+                padding: 40px 20px;
+                border-radius: 20px;
+            }
+
+            .download-box h2 {
+                font-size: 1.8rem;
+            }
+
+            .download-box p {
+                font-size: 0.92rem;
+                margin-bottom: 24px;
+            }
+
+            .download-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .faq {
+                padding: 70px 18px;
+            }
+
+            .footer {
+                padding: 40px 18px 24px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 14px;
+                text-align: center;
+            }
+        }
+
     </style>
 </head>
 
@@ -1651,6 +1917,25 @@
 
     <script>
         // Basit FAQ açma/kapama scripti
+        
+        // Mobil hamburger menü kontrolü
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (hamburger && navLinks) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+        }
+
         document.querySelectorAll('.faq-question').forEach(item => {
             item.addEventListener('click', () => {
                 const parent = item.parentElement;
