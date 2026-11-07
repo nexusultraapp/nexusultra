@@ -437,6 +437,7 @@
             display: flex;
             gap: 16px;
             align-items: center;
+            flex-wrap: wrap;
         }
 
         .btn-primary {
@@ -460,6 +461,29 @@
             transform: translateY(-3px);
             box-shadow: 0 10px 40px rgba(255, 42, 141, 0.6);
         }
+        .btn-android {
+            background: linear-gradient(135deg, #00f5d4, #00b4d8);
+            color: #0b071a;
+            border: none;
+            padding: 16px 36px;
+            border-radius: 14px;
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition);
+            box-shadow: 0 6px 30px rgba(0, 245, 212, 0.4);
+            text-decoration: none;
+        }
+
+        .btn-android:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 40px rgba(0, 245, 212, 0.6);
+            color: #0b071a;
+        }
+
 
         .btn-secondary {
             background: rgba(255, 255, 255, 0.06);
@@ -1251,7 +1275,7 @@
             <li><a href="#platforms">Desteklenen Siteler</a></li>
             <li><a href="#specs">Teknik Detaylar</a></li>
             <li><a href="#faq">SSS</a></li>
-            <li><a href="https://github.com/nexusultraapp/nexusultra/releases/download/v1.1.2/NexusUltraSetup.exe" class="nav-cta"><i class="fa-solid fa-download"></i> İndir</a></li>
+            <li><a href="#download" class="nav-cta"><i class="fa-solid fa-download"></i> İndir</a></li>
         </ul>
         <button class="hamburger" aria-label="Menü">
             <span></span>
@@ -1265,13 +1289,16 @@
         <div class="hero-grid">
             <div class="hero-content">
                 <div class="hero-badge">
-                    <span class="dot"></span> v1.1.2 Kararlı Sürüm Yayında
+                    <span class="dot"></span> v1.2.0 (Android) & v1.1.2 (PC) Yayında
                 </div>
                 <h1>Nexus Video & Müzik <span class="gradient-text">İndirici</span></h1>
                 <p class="hero-desc">NexusUltra (Nexus) ile YouTube, TikTok, Instagram, Facebook ve 1000+ platformdan videoları ve müzikleri en yüksek kalitede (4K/8K), hızlı ve reklamsız olarak bilgisayarınıza indirin.</p>
                 <div class="hero-buttons">
                     <a href="https://github.com/nexusultraapp/nexusultra/releases/download/v1.1.2/NexusUltraSetup.exe" class="btn-primary">
-                        <i class="fa-solid fa-download"></i> Nexus İndir (Win 10/11)
+                        <i class="fa-brands fa-windows"></i> Windows İndir (PC)
+                    </a>
+                    <a href="https://github.com/nexusultraapp/nexusultra/releases/download/v1.2.0/NexusUltra.apk" class="btn-android">
+                        <i class="fa-brands fa-android"></i> Android APK İndir
                     </a>
                     <a href="#features" class="btn-secondary">
                         <i class="fa-solid fa-arrow-down"></i> Nexus Özellikleri
@@ -1493,21 +1520,21 @@
                 <div class="spec-icon"><i class="fa-solid fa-code-branch"></i></div>
                 <div>
                     <div class="spec-label">Sürüm</div>
-                    <div class="spec-value">v1.1.2 Kararlı</div>
+                    <div class="spec-value">v1.1.2 (PC) / v1.2.0 (APK)</div>
                 </div>
             </div>
             <div class="spec-row">
                 <div class="spec-icon"><i class="fa-solid fa-file-arrow-down"></i></div>
                 <div>
                     <div class="spec-label">Dosya Boyutu</div>
-                    <div class="spec-value">48 MB (Setup)</div>
+                    <div class="spec-value">48 MB (Setup) / 49 MB (APK)</div>
                 </div>
             </div>
             <div class="spec-row">
                 <div class="spec-icon"><i class="fa-solid fa-desktop"></i></div>
                 <div>
-                    <div class="spec-label">İşletim Sistemi</div>
-                    <div class="spec-value">Windows 10, Windows 11</div>
+                    <div class="spec-label">Desteklenen Platformlar</div>
+                    <div class="spec-value">Windows 10/11 & Android 8.0+</div>
                 </div>
             </div>
             <div class="spec-row">
@@ -1521,17 +1548,22 @@
     </section>
 
     <!-- DOWNLOAD SECTION -->
-    <section class="download-section">
+    <section class="download-section" id="download">
         <div class="download-box">
             <h2>NexusUltra (Nexus) İle Hemen Başlayın</h2>
             <p>Favori videolarınızı yüksek kalitede indirmek için Nexus video indirici'nin en güvenli ve hızlı yolunu deneyin.</p>
-            <a href="https://github.com/nexusultraapp/nexusultra/releases/download/v1.1.2/NexusUltraSetup.exe" class="btn-primary" style="margin: 0 auto; width: fit-content;">
-                <i class="fa-solid fa-download"></i> NexusUltra v1.1.2 İndir
-            </a>
+            <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin: 0 auto 24px auto;">
+                <a href="https://github.com/nexusultraapp/nexusultra/releases/download/v1.1.2/NexusUltraSetup.exe" class="btn-primary" style="margin: 0;">
+                    <i class="fa-brands fa-windows"></i> Nexus PC (Win 10/11)
+                </a>
+                <a href="https://github.com/nexusultraapp/nexusultra/releases/download/v1.2.0/NexusUltra.apk" class="btn-android" style="margin: 0;">
+                    <i class="fa-brands fa-android"></i> Nexus Android (APK)
+                </a>
+            </div>
             <div class="download-info">
-                <div class="download-info-item"><i class="fa-solid fa-check"></i> Windows 10/11 Uyumlu</div>
+                <div class="download-info-item"><i class="fa-solid fa-check"></i> Windows 10/11 & Android 8.0+ Uyumlu</div>
                 <div class="download-info-item"><i class="fa-solid fa-check"></i> Virüs Taramasından Geçti</div>
-                <div class="download-info-item"><i class="fa-solid fa-check"></i> Nexus Otomatik Güncelleme</div>
+                <div class="download-info-item"><i class="fa-solid fa-check"></i> %100 Ücretsiz & Reklamsız</div>
             </div>
         </div>
     </section>
